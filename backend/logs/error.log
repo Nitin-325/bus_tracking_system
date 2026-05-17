@@ -1,0 +1,32 @@
+2026-04-20 11:01:14 [[31merror[39m]: Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as post] (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\routes\auth.routes.js:8:8)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32)
+    at Module._load (node:internal/modules/cjs/loader:1300:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.require (node:internal/modules/cjs/loader:1504:12)
+2026-04-20 16:57:49 [[31merror[39m]: SequelizeConnectionRefusedError
+    at ConnectionManager.connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\mysql\connection-manager.js:92:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ConnectionManager._connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:222:24)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:174:32
+    at async ConnectionManager.getConnection (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:197:7)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:305:26
+    at async Sequelize.authenticate (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:457:5)
+    at async connectDB (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\config\database.js:37:3)
+    at async startServer (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\server.js:12:5)
+2026-04-20 16:59:40 [[31merror[39m]: SequelizeConnectionRefusedError
+    at ConnectionManager.connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\mysql\connection-manager.js:92:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ConnectionManager._connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:222:24)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:174:32
+    at async ConnectionManager.getConnection (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:197:7)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:305:26
+    at async Sequelize.authenticate (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:457:5)
+    at async connectDB (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\config\database.js:37:3)
+    at async startServer (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\server.js:12:5)
+2026-04-21 09:59:10 [[31merror[39m]: Notification error on trip start: Unknown column 'User.enrolledRoute' in 'where clause'

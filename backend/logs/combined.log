@@ -1,0 +1,2174 @@
+2026-04-19 19:03:02 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:03:04 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 19:03:04 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 19:03:04 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 19:07:36 [[32minfo[39m]: Socket connected: Nitin Chaudhari (driver) [HcECBpiBoYLU4LeeAAAB]
+2026-04-19 19:08:22 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-19 19:20:45 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:33:59 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:34:01 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 19:34:01 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 19:34:01 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 19:36:21 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [l9ME-G8YHQeWwTRwAAAB]
+2026-04-19 19:37:06 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-19 19:37:23 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [1JzfetJVfgk1I0ToAAAD]
+2026-04-19 19:37:30 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-19 19:42:46 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:42:48 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 19:42:48 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 19:42:48 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 19:43:05 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:43:06 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 19:43:06 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 19:43:06 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 19:43:11 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:43:55 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:51:36 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 19:51:38 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 19:51:38 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 19:51:38 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 21:11:27 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 21:11:29 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 21:11:29 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 21:11:29 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 21:11:57 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 21:11:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 21:11:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 21:11:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-19 21:12:30 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-19 21:12:31 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-19 21:12:31 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-19 21:12:31 [[32minfo[39m]: 📡 Environment: development
+2026-04-20 08:18:15 [[32minfo[39m]: ✅ MySQL Connected: bus_tracking
+2026-04-20 08:18:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-20 08:18:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-20 08:18:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-20 08:21:32 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [O6Gg0JPWKPWgrHLSAAAB]
+2026-04-20 08:21:50 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 08:22:25 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [QSeEbBP0gKq8Oj73AAAD]
+2026-04-20 08:22:32 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 08:24:05 [[32minfo[39m]: Socket connected: Nitin Chaudhari (driver) [s7fxfeCW76AcuFgGAAAF]
+2026-04-20 08:24:09 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:01:00 [[32minfo[39m]: ✅ MySQL connected
+2026-04-20 11:01:13 [[32minfo[39m]: ✅ Tables synced
+2026-04-20 11:13:59 [[32minfo[39m]: ✅ MySQL connected
+2026-04-20 11:17:34 [[32minfo[39m]: ✅ MySQL connected
+2026-04-20 11:17:48 [[32minfo[39m]: ✅ Tables synced
+2026-04-20 11:17:49 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-20 11:17:49 [[32minfo[39m]: 🚌 Bus Tracking Server running on port 5000
+2026-04-20 11:17:49 [[32minfo[39m]: 📡 Environment: development
+2026-04-20 11:19:55 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [6YhoJ39NwYbX4vM-AAAB]
+2026-04-20 11:20:31 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:20:48 [[32minfo[39m]: Socket connected: Nitin Chaudhari (student) [jf4fAU6qiyHaT4YAAAAD]
+2026-04-20 11:20:54 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:21:33 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [idk3tgPRM05_dZCdAAAF]
+2026-04-20 11:22:02 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — transport close
+2026-04-20 11:22:02 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [-pFyFKZ7PVhTU_cyAAAI]
+2026-04-20 11:22:02 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:22:39 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [Fw87Gbzn2Ghge2_HAAAK]
+2026-04-20 11:26:43 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — transport close
+2026-04-20 11:26:43 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [hgc9xb251fbJRmbPAAAN]
+2026-04-20 11:26:43 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:27:07 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [PGWBTReUIlV8aWGvAAAP]
+2026-04-20 11:28:17 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — transport close
+2026-04-20 11:28:18 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [cZ48d0n3SSnTW253AAAS]
+2026-04-20 11:28:18 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — client namespace disconnect
+2026-04-20 11:28:30 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [lZ6WY8x-71Om-0jaAAAU]
+2026-04-20 11:30:28 [[32minfo[39m]: ✅ MySQL connected
+2026-04-20 16:57:49 [[31merror[39m]: SequelizeConnectionRefusedError
+    at ConnectionManager.connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\mysql\connection-manager.js:92:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ConnectionManager._connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:222:24)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:174:32
+    at async ConnectionManager.getConnection (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:197:7)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:305:26
+    at async Sequelize.authenticate (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:457:5)
+    at async connectDB (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\config\database.js:37:3)
+    at async startServer (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\server.js:12:5)
+2026-04-20 16:59:40 [[31merror[39m]: SequelizeConnectionRefusedError
+    at ConnectionManager.connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\mysql\connection-manager.js:92:17)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async ConnectionManager._connect (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:222:24)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:174:32
+    at async ConnectionManager.getConnection (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\dialects\abstract\connection-manager.js:197:7)
+    at async C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:305:26
+    at async Sequelize.authenticate (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\node_modules\sequelize\lib\sequelize.js:457:5)
+    at async connectDB (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\config\database.js:37:3)
+    at async startServer (C:\Users\Nitin\OneDrive\Desktop\bus-tracking-system\backend\src\server.js:12:5)
+2026-04-20 17:28:55 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-20 17:29:08 [[32minfo[39m]: ✅ Tables synced
+2026-04-20 17:29:09 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-20 17:29:09 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-20 17:29:09 [[32minfo[39m]: 📡 Environment: development
+2026-04-20 17:29:09 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-20 17:29:38 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-20 17:29:42 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-20 17:29:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 04:29:03 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 04:29:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 04:29:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 04:29:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 04:29:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 04:29:19 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 04:32:30 [[32minfo[39m]: Socket connected: Nitin Chaudhari (admin) [1xr_K6xAMn6bJxWSAAAB]
+2026-04-21 04:41:20 [[32minfo[39m]: Socket disconnected: Nitin Chaudhari — transport close
+2026-04-21 09:21:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:22:45 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:25:21 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:29:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:35:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:37:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:22:33 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:22:33 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:22:35 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 10:22:35 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 10:22:35 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 10:22:35 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 10:23:00 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 10:23:08 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:23:08 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:31:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:31:28 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:32:04 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:32:04 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:32:05 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 10:32:05 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 10:32:05 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 10:32:05 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 10:33:41 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [qKGQrs8hgvM_xdGxAAAB]
+2026-04-21 10:36:36 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:36:51 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [VelZDmwzysk_0ZPDAAAE]
+2026-04-21 10:36:51 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:37:12 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [h24eIgcBQ0KmHDl3AAAH]
+2026-04-21 10:37:21 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:37:22 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zuw4scTGlJs2d5G5AAAJ]
+2026-04-21 10:37:22 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:37:36 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [S5zDs9MtHmamITBVAAAL]
+2026-04-21 10:37:36 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:37:40 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [RN-b6kWXPQGr2cQTAAAO]
+2026-04-21 10:38:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:38:24 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ylzqVHY2th3c11h7AAAR]
+2026-04-21 10:38:24 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:38:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tJx9WKvKF2Y59Z-8AAAU]
+2026-04-21 10:38:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:38:30 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [iueL-VyJNqJyL9G7AAAX]
+2026-04-21 10:38:30 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 10:38:33 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zkPnV8CXWZZzZYrxAAAa]
+2026-04-21 10:39:10 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 01:16:33 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 01:16:33 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 05:35:41 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 05:35:41 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 05:35:43 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 05:35:43 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 05:35:43 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 05:35:43 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 05:36:08 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 05:36:16 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 05:36:16 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 05:36:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 05:36:32 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 05:36:33 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 05:36:33 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 05:36:33 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 05:36:33 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 05:37:24 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [lqRN5xU5jAyMfpn8AAAC]
+2026-04-21 05:41:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:42:01 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [1BZqpBeQg2NDIe5hAAAF]
+2026-04-21 05:42:37 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:42:43 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [6_8lpadr7IV1dS9dAAAI]
+2026-04-21 05:43:34 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:44:41 [[32minfo[39m]: Socket connected: sonali (student) [x7sQ7zVc-mNb88rkAAAK]
+2026-04-21 05:45:07 [[32minfo[39m]: Socket disconnected: sonali — client namespace disconnect
+2026-04-21 05:46:06 [[32minfo[39m]: Socket connected: mayur (driver) [Tc-NpzgW2gDrLNkoAAAM]
+2026-04-21 05:46:21 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 05:46:34 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [oRwL9ol9jIsh4TBwAAAO]
+2026-04-21 05:46:35 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:46:41 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [vXzp2DXS_YI78V1aAAAR]
+2026-04-21 05:47:49 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:47:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [wvJNFar-LgfgT3zqAAAU]
+2026-04-21 05:47:58 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:48:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Nx7roXWUEg0dKGabAAAX]
+2026-04-21 05:48:06 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 05:48:25 [[32minfo[39m]: Socket connected: mayur (driver) [70DoWEdhi9rDDabgAAAZ]
+2026-04-21 05:48:25 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 05:48:31 [[32minfo[39m]: Socket connected: mayur (driver) [sF0ii_sgJ8L7SrdeAAAc]
+2026-04-21 05:51:18 [[32minfo[39m]: Socket disconnected: mayur — transport close
+2026-04-21 05:51:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 05:51:43 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 05:51:44 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 05:51:44 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 05:51:44 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 05:51:44 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:01:31 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:01:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:01:34 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 09:01:34 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 09:01:34 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 09:01:34 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:15:18 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 09:15:24 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:15:24 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:16:02 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:16:02 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:16:03 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 09:16:03 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 09:16:03 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 09:16:03 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:17:18 [[32minfo[39m]: Socket connected: mayur (driver) [Ai8PEaenXF929PreAAAC]
+2026-04-21 09:18:36 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 09:18:55 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [vxZTdG6rh1vp46nsAAAE]
+2026-04-21 09:18:56 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:19:01 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [D-H_9ykkDkbH13iRAAAH]
+2026-04-21 09:19:07 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:21:01 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [AhYT8TzjH0too3gOAAAJ]
+2026-04-21 09:21:35 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:21:47 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zyn5XSfiyCgwnSS8AAAM]
+2026-04-21 09:22:29 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:23:43 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [gxI6Ctm9hvffG39KAAAP]
+2026-04-21 09:24:34 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:24:58 [[32minfo[39m]: Socket connected: mayur (driver) [RQGFdxF-HhFmZgv5AAAR]
+2026-04-21 09:24:59 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 09:25:10 [[32minfo[39m]: Socket connected: mayur (driver) [5Wxv4zu6T5R24_FpAAAT]
+2026-04-21 09:29:10 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 09:29:47 [[32minfo[39m]: Socket connected: sonali (student) [gNVl_A7WvngVGNkvAAAV]
+2026-04-21 09:34:58 [[32minfo[39m]: Socket disconnected: sonali — client namespace disconnect
+2026-04-21 09:44:58 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:44:58 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:44:59 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 09:44:59 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 09:44:59 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 09:44:59 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:49:59 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:49:59 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:50:00 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 09:50:00 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 09:50:00 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 09:50:00 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:50:03 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 09:50:13 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:50:13 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:50:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 09:50:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 09:50:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 09:50:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 09:50:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 09:50:19 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 09:50:23 [[32minfo[39m]: 🚌 Bus simulator initialised for 8 buses
+2026-04-21 09:50:23 [[32minfo[39m]: 🔄 Bus simulation loop started
+2026-04-21 09:53:39 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [TQul9QcjyjYPseaeAAAB]
+2026-04-21 09:58:31 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 09:58:52 [[32minfo[39m]: Socket connected: mayur (driver) [ztelipn4NYeKMsAxAAAD]
+2026-04-21 09:59:10 [[31merror[39m]: Notification error on trip start: Unknown column 'User.enrolledRoute' in 'where clause'
+2026-04-21 09:59:55 [[32minfo[39m]: Socket disconnected: mayur — client namespace disconnect
+2026-04-21 10:00:16 [[32minfo[39m]: Socket connected: sonali (student) [Y87nN38jZDU4KIonAAAF]
+2026-04-21 10:00:25 [[32minfo[39m]: Socket disconnected: sonali — client namespace disconnect
+2026-04-21 10:35:26 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:35:26 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:35:27 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 10:35:27 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 10:35:27 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 10:35:27 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 10:35:30 [[32minfo[39m]: 🚌 Bus simulator initialised for 0 buses
+2026-04-21 10:35:30 [[32minfo[39m]: 🔄 Bus simulation loop started
+2026-04-21 10:36:34 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 10:36:34 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 10:36:35 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 10:36:35 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 10:36:35 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 10:36:35 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 11:00:14 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 11:00:14 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 11:00:16 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 11:00:16 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 11:00:16 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 11:00:16 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 11:00:19 [[32minfo[39m]: 🚌 Bus simulator initialised for 0 buses
+2026-04-21 11:00:19 [[32minfo[39m]: 🔄 Bus simulation loop started
+2026-04-21 11:02:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [3L_giWQbcautGbIPAAAB]
+2026-04-21 11:06:18 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-21 11:06:20 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [72O6ZuQAHKektDmBAAAD]
+2026-04-21 22:17:44 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:17:44 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:17:47 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 22:17:47 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 22:17:47 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 22:17:47 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 22:17:50 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-21 22:17:50 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-21 22:17:50 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-21 22:18:18 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:18:18 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:29:49 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:29:55 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:29:56 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 22:29:56 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 22:29:56 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 22:29:56 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 22:29:59 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-21 22:29:59 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-21 22:29:59 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-21 22:30:04 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 22:30:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:30:20 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:41:54 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:41:54 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:41:56 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 22:41:56 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 22:41:56 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 22:41:56 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 22:41:59 [[32minfo[39m]: 🚌 Building road paths for 24 buses...
+2026-04-21 22:41:59 [[32minfo[39m]: ✅ Bus simulator initialised for 24 buses
+2026-04-21 22:41:59 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-21 22:42:03 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-21 22:43:03 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:43:03 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:44:40 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:44:40 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:45:33 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 22:45:34 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 22:45:34 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 22:45:34 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 22:45:34 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 22:45:34 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-21 22:45:38 [[32minfo[39m]: 🚌 Building road paths for 24 buses...
+2026-04-21 22:45:38 [[32minfo[39m]: ✅ Bus simulator initialised for 24 buses
+2026-04-21 22:45:38 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-21 22:46:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [HdYZZSuktqljARO1AAAC]
+2026-04-21 22:46:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 22:47:00 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [3g3qbOfTvfkTHT3ZAAAE]
+2026-04-21 22:52:32 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-21 22:53:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [KFUK03IRfXFn0fg_AAAG]
+2026-04-21 22:54:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 22:55:57 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OKp3ZgJHAIC62coPAAAI]
+2026-04-21 22:56:44 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 22:56:49 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [P_LOyjus0qJQX87VAAAK]
+2026-04-21 22:56:59 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 23:02:06 [[32minfo[39m]: Socket connected: Nilesh Chaudhari (driver) [NBISR9dO_E1yCLZEAAAM]
+2026-04-21 23:02:15 [[32minfo[39m]: Socket disconnected: Nilesh Chaudhari — transport close
+2026-04-21 23:02:15 [[32minfo[39m]: Socket connected: Nilesh Chaudhari (driver) [MuUMv-9wQPqMPSfwAAAP]
+2026-04-21 23:02:53 [[32minfo[39m]: Socket disconnected: Nilesh Chaudhari — transport close
+2026-04-21 23:02:54 [[32minfo[39m]: Socket connected: Nilesh Chaudhari (driver) [Bq7ulOUX3EiZU_bIAAAS]
+2026-04-21 23:02:56 [[32minfo[39m]: Socket disconnected: Nilesh Chaudhari — transport close
+2026-04-21 23:02:57 [[32minfo[39m]: Socket connected: Nilesh Chaudhari (driver) [Pp9pV4M2iwqVdZYrAAAV]
+2026-04-21 23:03:27 [[32minfo[39m]: Socket disconnected: Nilesh Chaudhari — client namespace disconnect
+2026-04-21 23:03:27 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [a7b6D6-xS1PSiwBhAAAX]
+2026-04-21 23:03:45 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 23:04:00 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [bkFDqLsLLfD2fTRYAAAa]
+2026-04-21 23:06:45 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-21 23:09:25 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [mQHTbqnLuTOz0HvJAAAd]
+2026-04-21 23:15:56 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-21 23:16:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-21 23:16:01 [[32minfo[39m]: ✅ Tables synced
+2026-04-21 23:16:02 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-21 23:16:02 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-21 23:16:02 [[32minfo[39m]: 📡 Environment: development
+2026-04-21 23:16:02 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 10:09:05 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 10:09:05 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 10:09:08 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 10:09:08 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 10:09:08 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 10:09:08 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 10:09:11 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-22 10:09:11 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-22 10:09:11 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-22 10:10:08 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [lLg6G-dhUCxKXf_TAAAC]
+2026-04-22 10:10:54 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-22 10:10:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [9jarfpvB6B3bRFroAAAF]
+2026-04-22 10:14:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 10:14:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [JAJqF3XZaQ3hB9XVAAAI]
+2026-04-22 10:16:56 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 10:22:33 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tsuFLEEAaU2dwEnDAAAK]
+2026-04-22 10:22:59 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-22 10:43:37 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 10:43:37 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 10:43:38 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 10:43:38 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 10:43:38 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 10:43:38 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 10:54:58 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 10:54:58 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 10:54:59 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 10:54:59 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 10:54:59 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 10:54:59 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 10:55:02 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-22 10:55:02 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-22 10:55:02 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-22 10:55:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Ev-EfF4NVjzz3Rr0AAAB]
+2026-04-22 11:14:44 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [X2_L-Po4flKvYcigAAAE]
+2026-04-22 11:14:46 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 11:36:16 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 11:36:35 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [DMyxTng003aY8GBNAAAG]
+2026-04-22 11:37:23 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 12:09:21 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tPdEys0j9w_cofhyAAAI]
+2026-04-22 12:39:45 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-22 13:22:07 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:22:08 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:28:17 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:28:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:28:24 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:28:24 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:28:40 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:28:40 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:29:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:29:52 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:33:35 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:33:35 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:34:58 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:34:58 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:37:11 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:37:11 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:50:09 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:50:09 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 13:50:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 13:50:23 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:33:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:33:52 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:34:48 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:34:48 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:35:16 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:35:16 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:43:02 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:43:02 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:43:03 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 23:43:03 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 23:43:03 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 23:43:03 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 23:43:07 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-22 23:43:07 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-22 23:43:07 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-22 23:44:03 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-22 23:44:12 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:44:12 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:44:13 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 23:44:13 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 23:44:13 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 23:44:13 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 23:44:16 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-22 23:44:16 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-22 23:44:16 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-22 23:44:30 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:44:30 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:44:32 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 23:44:32 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 23:44:32 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 23:44:32 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 23:56:03 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-22 23:56:03 [[32minfo[39m]: ✅ Tables synced
+2026-04-22 23:56:04 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-22 23:56:04 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-22 23:56:04 [[32minfo[39m]: 📡 Environment: development
+2026-04-22 23:56:04 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-22 23:56:07 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-22 23:56:07 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-22 23:56:07 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-22 23:56:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zHk9SgYl568OE5JNAAAB]
+2026-04-23 00:18:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 00:18:52 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 00:22:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 00:22:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 00:28:15 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 00:28:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 00:36:46 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 00:36:46 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 00:37:00 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 00:37:00 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 00:37:01 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 00:37:01 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 00:37:01 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 00:37:01 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 00:37:04 [[32minfo[39m]: 🚌 Building road paths for 24 buses...
+2026-04-23 00:37:04 [[32minfo[39m]: ✅ Bus simulator initialised for 24 buses
+2026-04-23 00:37:04 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 00:38:22 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [sRyeHHfopffo87hvAAAC]
+2026-04-23 00:38:22 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-23 00:38:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [W2W-ecVoemXnJbRYAAAE]
+2026-04-23 00:56:04 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 00:56:05 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Z7B10DZbFXL6diCNAAAH]
+2026-04-23 01:21:20 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-23 01:24:33 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 01:24:33 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 01:24:42 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 01:24:42 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 01:24:51 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 01:24:51 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 01:24:52 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 01:24:52 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 01:24:52 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 01:24:52 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 01:24:55 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 01:24:55 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 01:24:55 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 01:26:33 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [7AQ_VyyIiPXK65DPAAAC]
+2026-04-23 01:29:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [TjiHEx9GOQyYg5BWAAAF]
+2026-04-23 01:29:41 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 01:29:42 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 01:44:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 01:44:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 01:44:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 01:44:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 01:44:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 01:44:58 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 01:45:01 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 01:45:01 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 01:45:01 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 01:45:22 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [vv8cSe3jmQRnKXU6AAAC]
+2026-04-23 01:45:27 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 01:45:48 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [YXjp6cVg9U5jJNubAAAF]
+2026-04-23 03:16:51 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 06:42:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 06:42:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 06:42:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 06:42:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 06:43:47 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 06:43:47 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 06:43:48 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 06:43:48 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 06:43:48 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 06:43:48 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 06:43:52 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 06:43:52 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 06:43:52 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 06:45:21 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [kU1ceVKpEboLspnmAAAC]
+2026-04-23 06:56:18 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-23 06:56:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 06:56:23 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 06:56:30 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 06:56:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 06:56:31 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 06:56:31 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 06:56:31 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 06:56:31 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 06:56:33 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [yArAWigc0gzl3xnuAAAB]
+2026-04-23 06:56:34 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 06:56:34 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 06:56:34 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 06:56:49 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Ogax77gaSQUly9n7AAAE]
+2026-04-23 06:57:14 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 07:09:43 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 07:09:43 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [CkHCi4aZJZN1k9A8AAAH]
+2026-04-23 07:12:41 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-23 07:12:53 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:12:53 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:12:54 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:12:54 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:12:54 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:12:54 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:12:55 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [igANBKrJFSF_aXX3AAAB]
+2026-04-23 07:12:57 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:12:57 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:12:57 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:13:24 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [4tlVyRPVvcz5EfiVAAAE]
+2026-04-23 07:13:27 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 07:13:34 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-23 07:14:11 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [q7L6XoFhZwKyiLyYAAAG]
+2026-04-23 07:37:15 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:37:15 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:37:17 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:37:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:37:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:37:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:37:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:37:19 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:37:19 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tpIwcjvRRCUyRd-SAAAB]
+2026-04-23 07:37:22 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:37:22 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:37:22 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:37:28 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:37:28 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:37:29 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:37:29 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:37:29 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:37:29 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:37:29 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [nQY5tg_nsdETE--9AAAB]
+2026-04-23 07:37:32 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:37:32 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:37:32 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:37:45 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-23 07:37:58 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:37:58 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:37:59 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:37:59 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:37:59 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:37:59 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:37:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [2qoxzyZh7H3NEUzwAAAB]
+2026-04-23 07:38:02 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:38:02 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:38:02 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:38:27 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [IizAF-DaDkHmIrX8AAAE]
+2026-04-23 07:45:45 [[32minfo[39m]: Stop auto-created: "Bendale Stop" (21.013795, 75.542105)
+2026-04-23 07:45:45 [[32minfo[39m]: Stop auto-created: "Jalgaon Bus Stand" (21.006077, 75.563546)
+2026-04-23 07:45:46 [[32minfo[39m]: Stop auto-created: "Akashwani Stop" (20.999286, 75.561368)
+2026-04-23 07:45:46 [[32minfo[39m]: Stop auto-created: "Gujral Petrol Pump" (21.017024, 75.537211)
+2026-04-23 07:45:46 [[32minfo[39m]: Stop auto-created: "Khote Nagar Stop" (21.018025, 75.529753)
+2026-04-23 07:45:46 [[32minfo[39m]: Stop auto-created: "ITI College Stop" (21.004229, 75.552524)
+2026-04-23 07:45:46 [[32minfo[39m]: Stop auto-created: "Shiv Colony Stop" (21.008556, 75.546447)
+2026-04-23 07:50:34 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 07:51:31 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:51:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:51:33 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:51:33 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:51:34 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:51:34 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:51:34 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:51:34 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:51:36 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Jjm-Qj-iYDZdQxlUAAAB]
+2026-04-23 07:51:37 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:51:37 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:51:37 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:52:17 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:52:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:52:18 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:52:18 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:52:18 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:52:18 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:52:19 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [PeNbtpZOHDzuqVtvAAAB]
+2026-04-23 07:52:21 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:52:21 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:52:21 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:52:34 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 07:52:34 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 07:52:34 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 07:52:34 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 07:52:34 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 07:52:34 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 07:52:35 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [PW1KE9AGD5_lBRkwAAAB]
+2026-04-23 07:52:37 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 07:52:37 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 07:52:37 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 07:52:48 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 07:52:55 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [AyWCI1Q9y0IxcQ3kAAAE]
+2026-04-23 08:05:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 08:05:20 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 08:05:22 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 08:05:22 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 08:05:22 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 08:05:22 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 08:05:25 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 08:05:25 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 08:05:25 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 08:05:27 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Ak7pZaZV9AtrNlN5AAAB]
+2026-04-23 08:05:33 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 08:05:42 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [hYUpZ2lAPD7BGaQoAAAE]
+2026-04-23 08:07:39 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 08:07:39 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [92cpimpaIAaj0srvAAAH]
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "SSBT College Bambhori" (21.016488, 75.504473)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Shiv Colony Stop" (21.008542, 75.546478)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Khote Nagar Stop" (21.018033, 75.529734)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "ITI College Stop" (21.004212, 75.552584)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Bendale Stop" (21.013789, 75.542098)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Gujral Petrol Pump Stop" (21.017005, 75.537229)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Akashwani Stop" (20.999256, 75.56139)
+2026-04-23 08:13:24 [[32minfo[39m]: Stop auto-created: "Jalgaon Bus Stand" (21.006102, 75.56355)
+2026-04-23 08:13:37 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 08:13:37 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [YVcVkw3ovN5NAmEtAAAK]
+2026-04-23 08:26:01 [[32minfo[39m]: Stop auto-created: "Icchadevi Chowk Stop" (20.995113, 75.566025)
+2026-04-23 08:26:01 [[32minfo[39m]: Stop auto-created: "Godavari College, Jalgaon" (21.005527, 75.59878)
+2026-04-23 08:26:01 [[32minfo[39m]: Stop auto-created: "Ajintha Stop" (21.002674, 75.57751)
+2026-04-23 08:26:01 [[32minfo[39m]: Stop auto-created: "Kalinka Mata Temple Stop" (21.008131, 75.583528)
+2026-04-23 08:26:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 08:26:17 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [FsQu-2khOmHsVlZYAAAN]
+2026-04-23 08:41:38 [[32minfo[39m]: Stop auto-created: "Mohadi Road Stop" (20.989072, 75.564814)
+2026-04-23 08:41:38 [[32minfo[39m]: Stop auto-created: "GH Raisoni College, Jalgaon" (20.962317, 75.553139)
+2026-04-23 09:55:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 09:55:32 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 09:55:35 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 09:55:35 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 09:55:35 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 09:55:35 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 09:55:37 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [yfIAEnWyB4RLtuYAAAAB]
+2026-04-23 09:55:38 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 09:55:38 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 09:55:38 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:03:12 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:03:12 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:03:13 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:03:13 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:03:13 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:03:13 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:03:15 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [bcvDkBxAgAb95ONVAAAB]
+2026-04-23 10:03:17 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:03:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:03:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:03:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:03:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:03:19 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:03:19 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [GzWTNoDPqE9kMMbBAAAB]
+2026-04-23 10:03:22 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 10:03:22 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 10:03:22 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:03:45 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:03:45 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:03:46 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:03:46 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:03:46 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:03:46 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:03:46 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [gM8o1gnkApbTDz3NAAAB]
+2026-04-23 10:03:49 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-23 10:03:49 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-23 10:03:49 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:05:21 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:05:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:05:23 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:05:23 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:05:23 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:05:23 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:05:25 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OtmV7UBWSfzm6kCmAAAB]
+2026-04-23 10:05:26 [[32minfo[39m]: 🚌 Initializing 0 buses with SSBT schedule...
+2026-04-23 10:05:26 [[32minfo[39m]: ✅ SSBT Simulator ready: 0 buses (0 morning, 0 evening)
+2026-04-23 10:05:26 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:07:09 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:07:09 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:07:10 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:07:10 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:07:10 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:07:10 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:07:12 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [eqoYiraHfFCjUJL7AAAB]
+2026-04-23 10:07:14 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:07:14 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:07:18 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:07:18 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:07:20 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:07:20 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:07:20 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:07:20 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:07:20 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [QJGCulTJZtMPNWkEAAAB]
+2026-04-23 10:07:27 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:07:27 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:07:29 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:07:29 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:07:29 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:07:29 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:07:31 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [PRI0uuEKlBM-2kG6AAAB]
+2026-04-23 10:07:32 [[32minfo[39m]: 🚌 Initializing 0 buses with SSBT schedule...
+2026-04-23 10:07:32 [[32minfo[39m]: ✅ SSBT Simulator ready: 0 buses (0 morning, 0 evening)
+2026-04-23 10:07:32 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:08:12 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:08:13 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:08:14 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:08:14 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:08:14 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:08:14 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:08:14 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [1GXpop7qSwGA6hlsAAAB]
+2026-04-23 10:08:17 [[32minfo[39m]: 🚌 Initializing 0 buses with SSBT schedule...
+2026-04-23 10:08:17 [[32minfo[39m]: ✅ SSBT Simulator ready: 0 buses (0 morning, 0 evening)
+2026-04-23 10:08:17 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:14:46 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:14:47 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:14:51 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:14:51 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:14:52 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:14:52 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:14:52 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:14:52 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:14:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tjtzcRxnX2D1Uv5SAAAB]
+2026-04-23 10:14:55 [[32minfo[39m]: 🚌 Initializing 0 buses with SSBT schedule...
+2026-04-23 10:14:55 [[32minfo[39m]: ✅ SSBT Simulator ready: 0 buses (0 morning, 0 evening)
+2026-04-23 10:14:55 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:49:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:49:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 10:49:42 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 10:49:42 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 10:49:42 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 10:49:42 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 10:49:45 [[32minfo[39m]: 🚌 Building road paths for 1 buses...
+2026-04-23 10:49:45 [[32minfo[39m]: ✅ Bus simulator initialised for 1 buses
+2026-04-23 10:49:45 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 10:51:25 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [kQWliaXgNswhUngCAAAB]
+2026-04-23 10:57:49 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 10:59:01 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-23 10:59:31 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 10:59:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 11:05:37 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 11:05:37 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 11:06:31 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 11:06:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 11:06:32 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 11:06:32 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 11:06:32 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 11:06:32 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 11:06:36 [[32minfo[39m]: 🚌 Building road paths for 1 buses...
+2026-04-23 11:06:36 [[32minfo[39m]: ✅ Bus simulator initialised for 1 buses
+2026-04-23 11:06:36 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 11:07:10 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [bNo0oWPP-_HCtu-LAAAB]
+2026-04-23 11:09:08 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 11:09:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [gWRZUd4PUcz3WhcbAAAE]
+2026-04-23 11:10:41 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 11:10:41 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ANPkRQRd1qvUJv4sAAAH]
+2026-04-23 11:11:40 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 11:11:40 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [wXGJAVGZ-2blwZ8TAAAK]
+2026-04-23 11:12:05 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-23 11:12:57 [[32minfo[39m]: Socket connected: NileshChau (student) [jXPyfHF-zM3-8uRWAAAM]
+2026-04-23 11:13:17 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-23 11:13:54 [[32minfo[39m]: Socket connected: NiluChau (driver) [uK_zym3HBVqb5SdDAAAO]
+2026-04-23 11:14:02 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-23 11:14:12 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [V4iShZHmcKY6s3kKAAAQ]
+2026-04-23 11:34:18 [[32minfo[39m]: Stop auto-created: "Girana Pumping Stop" (21.002694, 75.537314)
+2026-04-23 11:34:18 [[32minfo[39m]: Stop auto-created: "R M S Colony" (20.999244, 75.538932)
+2026-04-23 11:34:18 [[32minfo[39m]: Stop auto-created: "Pimprala Road Stop" (21.014258, 75.532169)
+2026-04-23 11:34:18 [[32minfo[39m]: Stop auto-created: "Savkheda Road Stop" (21.009493, 75.532819)
+2026-04-23 11:41:31 [[32minfo[39m]: Stop auto-created: "Girnai Colony" (21.023844, 75.526382)
+2026-04-23 11:41:31 [[32minfo[39m]: Stop auto-created: "Shivaji Nagar" (21.019488, 75.549052)
+2026-04-23 11:41:31 [[32minfo[39m]: Stop auto-created: "Tilak Nagar" (21.021131, 75.539889)
+2026-04-23 11:41:58 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 11:41:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [xEKvbLoTQ4an5TGKAAAT]
+2026-04-23 11:42:56 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 11:43:07 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 11:43:07 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 11:43:09 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 11:43:09 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 11:43:09 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 11:43:09 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 22:43:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:43:01 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:43:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:43:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:43:40 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:43:40 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:43:42 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 22:43:42 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 22:43:42 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 22:43:42 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 22:43:45 [[32minfo[39m]: 🚌 [BusSimulator] Initialising 12 buses with real-time schedule
+2026-04-23 22:43:45 [[32minfo[39m]: ⏱️  Bus simulator running on real schedule (09-11 AM / 4-6 PM)
+2026-04-23 22:43:47 [[32minfo[39m]:   ✅ SSBT-E03 (evening) — 173 road points
+2026-04-23 22:43:48 [[32minfo[39m]:   ✅ SSBT-E12 (evening) — 6 road points
+2026-04-23 22:43:48 [[32minfo[39m]:   ✅ SSBT-E02 (evening) — 158 road points
+2026-04-23 22:43:49 [[32minfo[39m]:   ✅ SSBT-E01 (evening) — 185 road points
+2026-04-23 22:43:50 [[32minfo[39m]:   ✅ SSBT-E04 (evening) — 211 road points
+2026-04-23 22:43:52 [[32minfo[39m]:   ✅ SSBT-E07 (evening) — 169 road points
+2026-04-23 22:43:53 [[32minfo[39m]:   ✅ SSBT-E08 (evening) — 217 road points
+2026-04-23 22:43:54 [[32minfo[39m]:   ✅ SSBT-E05 (evening) — 193 road points
+2026-04-23 22:43:54 [[32minfo[39m]:   ✅ SSBT-E06 (evening) — 194 road points
+2026-04-23 22:43:55 [[32minfo[39m]:   ✅ SSBT-E09 (evening) — 6 road points
+2026-04-23 22:43:55 [[32minfo[39m]:   ✅ SSBT-E10 (evening) — 6 road points
+2026-04-23 22:43:55 [[32minfo[39m]:   ✅ SSBT-E11 (evening) — 6 road points
+2026-04-23 22:44:27 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zG6w8iC9f5N9neNNAAAC]
+2026-04-23 22:48:25 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 22:48:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [fOKWDN8crvdjm19iAAAF]
+2026-04-23 22:49:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 22:49:17 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [IyLJHfLIvI0Q-9efAAAI]
+2026-04-23 22:49:51 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 22:49:51 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [x4sUXaJPsQh8vIQjAAAL]
+2026-04-23 22:50:18 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 22:51:58 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:51:58 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:51:59 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 22:51:59 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 22:51:59 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 22:51:59 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 22:52:02 [[32minfo[39m]: 🚌 Building road paths for 12 buses...
+2026-04-23 22:52:02 [[32minfo[39m]: ✅ Bus simulator initialised for 12 buses
+2026-04-23 22:52:02 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 22:52:27 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:52:27 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:52:28 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 22:52:28 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 22:52:28 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 22:52:28 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 22:53:07 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 22:53:07 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 22:53:08 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 22:53:08 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 22:53:08 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 22:53:08 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 22:53:11 [[32minfo[39m]: 🚌 Building road paths for 12 buses...
+2026-04-23 22:53:11 [[32minfo[39m]: ✅ Bus simulator initialised for 12 buses
+2026-04-23 22:53:11 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 22:53:42 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [xSFzYvoK8XK25_IIAAAC]
+2026-04-23 22:55:53 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-23 22:55:53 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tBuhW-4RGrMQmLwsAAAF]
+2026-04-23 22:58:46 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-23 22:58:57 [[32minfo[39m]: Socket connected: NileshChau (student) [jcrczolDHgq453R7AAAH]
+2026-04-23 22:59:06 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-23 22:59:12 [[32minfo[39m]: Socket connected: NileshChau (student) [YhJ46_9co5KhyHufAAAJ]
+2026-04-23 22:59:15 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-23 22:59:20 [[32minfo[39m]: Socket connected: NileshChau (student) [VZcV0sHJ6k-LBMhNAAAL]
+2026-04-23 23:51:31 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-23 23:51:31 [[32minfo[39m]: ✅ Tables synced
+2026-04-23 23:51:32 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-23 23:51:32 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-23 23:51:32 [[32minfo[39m]: 📡 Environment: development
+2026-04-23 23:51:32 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-23 23:51:35 [[32minfo[39m]: 🚌 Building road paths for 12 buses...
+2026-04-23 23:51:35 [[32minfo[39m]: ✅ Bus simulator initialised for 12 buses
+2026-04-23 23:51:35 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-23 23:52:10 [[32minfo[39m]: Socket connected: NileshChau (student) [c7U_RWM5CNWmdkHUAAAC]
+2026-04-23 23:52:16 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-23 23:52:43 [[32minfo[39m]: Socket connected: NiluChau (driver) [-AfEi6J8ucyssla4AAAE]
+2026-04-23 23:52:56 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-23 23:53:04 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [aeD6jcAJd2HwVyTSAAAG]
+2026-04-23 23:53:52 [[32minfo[39m]: Bus SSBT-E01 driver assigned: 1052
+2026-04-23 23:54:11 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-23 23:54:16 [[32minfo[39m]: Socket connected: NiluChau (driver) [yLt1zsdtjFXC_qlfAAAI]
+2026-04-23 23:54:38 [[32minfo[39m]: Trip started: bus SSBT-E01 by NiluChau
+2026-04-23 23:54:58 [[32minfo[39m]: Trip ended: bus SSBT-E01, 0 min
+2026-04-23 23:55:15 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-23 23:55:23 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [BiKDLyQ4hkih4BjzAAAK]
+2026-04-24 00:01:28 [[32minfo[39m]: Stop auto-created: "Muktai Nagar Stop" (21.019208, 75.547582)
+2026-04-24 00:01:28 [[32minfo[39m]: Stop auto-created: "Old Dhule Road Stop" (21.022457, 75.533624)
+2026-04-24 00:01:28 [[32minfo[39m]: Stop auto-created: "Shivaji Nagar Stop" (21.018287, 75.55476)
+2026-04-24 00:01:54 [[32minfo[39m]: Bus SSBT-E01 driver assigned: unassigned
+2026-04-24 00:01:58 [[32minfo[39m]: Auto-assigned: NiluChau → bus SSBT-E01
+2026-04-24 00:02:24 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [oBSpB_XDoGIcCW0IAAAN]
+2026-04-24 00:02:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 00:02:33 [[32minfo[39m]: Socket connected: NiluChau (driver) [LAAkL7lDIxx3lFtbAAAP]
+2026-04-24 00:02:59 [[32minfo[39m]: Socket disconnected: NiluChau — transport close
+2026-04-24 00:02:59 [[32minfo[39m]: Socket connected: NiluChau (driver) [DSZgQdiQ770rHiMFAAAS]
+2026-04-24 00:03:33 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:03:33 [[32minfo[39m]: Socket connected: NiluChau (driver) [1IyTxWmfLqpTOmEsAAAV]
+2026-04-24 00:03:35 [[32minfo[39m]: Socket disconnected: NiluChau — transport close
+2026-04-24 00:03:37 [[32minfo[39m]: Socket disconnected: NiluChau — transport close
+2026-04-24 00:03:37 [[32minfo[39m]: Socket connected: NiluChau (driver) [bAVXGMinjZFS3nsdAAAY]
+2026-04-24 00:03:37 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-24 00:04:29 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:04:29 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:04:30 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:04:30 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:04:30 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:04:30 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:04:33 [[32minfo[39m]: 🚌 Building road paths for 12 buses...
+2026-04-24 00:04:33 [[32minfo[39m]: ✅ Bus simulator initialised for 12 buses
+2026-04-24 00:04:33 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:04:52 [[32minfo[39m]: Socket connected: NiluChau (driver) [WaokHI2-mPNDOx1GAAAB]
+2026-04-24 00:05:03 [[32minfo[39m]: Trip started: bus SSBT-E01 by NiluChau
+2026-04-24 00:05:29 [[32minfo[39m]: Trip ended: bus SSBT-E01, 0 min
+2026-04-24 00:06:00 [[33mwarn[39m]: EMERGENCY: Bus SSBT-E01 by NiluChau at 21.023566,75.776886
+2026-04-24 00:06:07 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-24 00:06:17 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [2kboSsjbLnWSU_ULAAAD]
+2026-04-24 00:06:22 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:06:22 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [4ZR578hHLgeewltxAAAG]
+2026-04-24 00:10:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:10:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [C2c1GMEpBujWj5fuAAAJ]
+2026-04-24 00:16:16 [[32minfo[39m]: Stop auto-created: "Nimkhedi Stop" (21.022204, 75.517343)
+2026-04-24 00:16:16 [[32minfo[39m]: Stop auto-created: "Suddata Colony Stop" (21.028762, 75.521923)
+2026-04-24 00:16:16 [[32minfo[39m]: Stop auto-created: "Shri Ram Nagar Stop" (21.022575, 75.533031)
+2026-04-24 00:18:14 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:18:14 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [HROmMJsPXpCfqZoOAAAM]
+2026-04-24 00:18:14 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 00:18:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:18:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:18:40 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:18:40 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:18:40 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:18:40 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:18:43 [[32minfo[39m]: 🚌 Building road paths for 12 buses...
+2026-04-24 00:18:43 [[32minfo[39m]: ✅ Bus simulator initialised for 12 buses
+2026-04-24 00:18:43 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:19:02 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [RgqYUHLQrRkRVOV3AAAB]
+2026-04-24 00:21:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:21:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [jl5lonOAUjUGRWclAAAE]
+2026-04-24 00:22:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 00:22:22 [[32minfo[39m]: Socket connected: NiluChau (driver) [irCnZR9erCMwMvD0AAAG]
+2026-04-24 00:22:25 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-24 00:22:35 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [BTZIkx9PJUToQByjAAAI]
+2026-04-24 00:45:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:45:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:45:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:45:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:45:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:45:58 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:45:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [2I6JAEnScxG7Cp-jAAAB]
+2026-04-24 00:46:01 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 00:46:01 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 00:46:01 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:46:22 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:46:31 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 00:46:36 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:46:36 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:46:37 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:46:37 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:46:37 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:46:37 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:46:40 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 00:46:40 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 00:46:40 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:46:56 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [rpLgXXwOtigRRujQAAAC]
+2026-04-24 00:48:02 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 00:48:08 [[32minfo[39m]: Socket connected: NiluChau (driver) [2cPJ1D7UVhh0A3KJAAAE]
+2026-04-24 00:48:18 [[32minfo[39m]: Socket disconnected: NiluChau — client namespace disconnect
+2026-04-24 00:48:30 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [R9y9VQlRNHdghKiyAAAG]
+2026-04-24 00:50:21 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:50:21 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [URgZCEE4fOQvGAoRAAAJ]
+2026-04-24 00:56:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:56:43 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:56:44 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:56:44 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:56:44 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:56:44 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:56:44 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [krXn0pbMfBOQFcsoAAAB]
+2026-04-24 00:56:47 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 00:56:47 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 00:56:47 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:57:24 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:57:24 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:57:25 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:57:25 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:57:25 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:57:25 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:57:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [6RpYFAKJs4Qg46guAAAB]
+2026-04-24 00:57:54 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:57:54 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:57:55 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:57:55 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:57:55 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:57:55 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 00:57:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [jTDrfAIG_H-BzvwzAAAB]
+2026-04-24 00:57:58 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 00:57:58 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 00:57:58 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 00:58:23 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Tbw88S_WkrW_X-ptAAAE]
+2026-04-24 00:58:26 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:59:15 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 00:59:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 00:59:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 00:59:21 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 00:59:21 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 00:59:21 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 00:59:21 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:00:47 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:00:47 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:00:48 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:00:48 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:00:48 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:00:48 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:00:51 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:00:51 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:00:51 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:01:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [q9mxO37rFjRFyhJUAAAC]
+2026-04-24 01:02:11 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 01:04:05 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:04:05 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:04:06 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:04:06 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:04:06 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:04:06 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:04:09 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:04:09 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:04:09 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:04:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:04:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:04:40 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:04:40 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:04:40 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:04:40 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:05:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:05:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:05:20 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:05:20 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:05:20 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:05:20 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:05:23 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:05:23 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:05:23 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:05:42 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [WAtnr6WMRGe9Y0dGAAAB]
+2026-04-24 01:06:57 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 01:07:08 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [cVL0fPW4PVgaXK4xAAAD]
+2026-04-24 01:08:46 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 01:09:02 [[32minfo[39m]: Socket connected: NileshChau (student) [DOpfCDZEvH-4siQcAAAF]
+2026-04-24 01:21:39 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-24 01:21:47 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [mn5_58bMIzcno-a2AAAH]
+2026-04-24 01:31:41 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:31:41 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:31:49 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:31:49 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:31:50 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:31:50 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:31:50 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:31:50 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:31:53 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:31:53 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:31:53 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:33:47 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:33:47 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:33:49 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:33:49 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:33:49 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:33:49 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:33:52 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:33:52 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:33:52 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:33:54 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 01:34:40 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 01:34:40 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 01:34:41 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 01:34:41 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 01:34:41 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 01:34:41 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 01:34:44 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 01:34:44 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 01:34:44 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 01:35:16 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [EbZ9xNYFU3X39ET8AAAB]
+2026-04-24 01:36:47 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 01:38:46 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [WqtPC4ZQdSjJL8G-AAAD]
+2026-04-24 01:39:53 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — client namespace disconnect
+2026-04-24 01:40:02 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [0o_0Xw06JbZJ1OGSAAAG]
+2026-04-24 01:41:14 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:41:14 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [_OELjoz6Tr7hl2CUAAAJ]
+2026-04-24 01:41:35 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:41:35 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [WVBtjlk87VgsjjLTAAAM]
+2026-04-24 01:41:36 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:41:36 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [TtAD85UzG9qxrK1vAAAP]
+2026-04-24 01:41:43 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:41:43 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [N0iajRuQSN_Qs58RAAAS]
+2026-04-24 01:41:56 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:41:56 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [C2tjUB4e1xYEon_nAAAV]
+2026-04-24 01:43:02 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 01:43:02 [[32minfo[39m]: Socket connected: Gaurav Kumbhar (student) [7MYjrr_kMn9v9slfAAAY]
+2026-04-24 01:58:02 [[32minfo[39m]: Socket disconnected: Gaurav Kumbhar — transport close
+2026-04-24 02:03:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [r0fJey2f52GudYB0AAAa]
+2026-04-24 02:04:02 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 02:05:12 [[32minfo[39m]: Socket connected: Driver101 (driver) [v7o3bwS8F4c_4yJmAAAc]
+2026-04-24 02:05:19 [[32minfo[39m]: Socket disconnected: Driver101 — client namespace disconnect
+2026-04-24 02:05:30 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [kskiH5M-WUIxNLrYAAAe]
+2026-04-24 02:07:10 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 02:07:30 [[32minfo[39m]: Socket connected: NileshChau (student) [pT4vLCka220Ioi3cAAAg]
+2026-04-24 02:07:41 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-24 02:09:10 [[32minfo[39m]: Socket connected: NileshChau (student) [ZRr-mgmW5yqoe5OWAAAi]
+2026-04-24 02:09:30 [[32minfo[39m]: Socket disconnected: NileshChau — transport close
+2026-04-24 02:09:30 [[32minfo[39m]: Socket connected: NileshChau (student) [8hPJjZ6WXGrRD4P8AAAl]
+2026-04-24 02:11:57 [[32minfo[39m]: Socket disconnected: NileshChau — transport close
+2026-04-24 02:12:05 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 02:12:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 02:12:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 02:12:20 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 02:12:20 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 02:12:20 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 02:12:20 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 02:12:23 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 02:12:23 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 02:12:23 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 02:12:42 [[32minfo[39m]: Socket connected: NileshChau (student) [NzZeBSBS9GYNARqvAAAC]
+2026-04-24 02:13:41 [[32minfo[39m]: Socket disconnected: NileshChau — transport close
+2026-04-24 02:13:42 [[32minfo[39m]: Socket connected: NileshChau (student) [Jq7XqPnlwjBSv6xUAAAF]
+2026-04-24 02:13:43 [[32minfo[39m]: Socket disconnected: NileshChau — transport close
+2026-04-24 02:13:43 [[32minfo[39m]: Socket connected: NileshChau (student) [1D48bl6n2b09lYu0AAAI]
+2026-04-24 02:14:29 [[32minfo[39m]: Socket disconnected: NileshChau — client namespace disconnect
+2026-04-24 02:19:36 [[32minfo[39m]: Socket connected: gaurav kumbhar (student) [35z3RkdE_Sq8Kc4BAAAK]
+2026-04-24 02:19:50 [[32minfo[39m]: Socket disconnected: gaurav kumbhar — transport close
+2026-04-24 02:19:50 [[32minfo[39m]: Socket connected: gaurav kumbhar (student) [uxsSk_Ssa6-KHIkkAAAN]
+2026-04-24 02:20:12 [[32minfo[39m]: Socket disconnected: gaurav kumbhar — transport close
+2026-04-24 02:23:47 [[32minfo[39m]: Socket connected: gaurav kumbhar (student) [bWb7d0t8ENI-EbLIAAAT]
+2026-04-24 02:24:04 [[32minfo[39m]: Socket disconnected: gaurav kumbhar — client namespace disconnect
+2026-04-24 02:24:12 [[32minfo[39m]: Socket connected: gaurav kumbhar (student) [UbZEEjYzymmdn0jrAAAV]
+2026-04-24 02:32:45 [[32minfo[39m]: Socket disconnected: gaurav kumbhar — client namespace disconnect
+2026-04-24 02:38:21 [[32minfo[39m]: Socket connected: user (student) [LPNVe9vxIqwoCsLGAAAX]
+2026-04-24 02:46:02 [[32minfo[39m]: Socket disconnected: user — transport close
+2026-04-24 02:51:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 02:51:01 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 02:51:02 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 02:51:02 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 02:51:02 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 02:51:02 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 02:51:05 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 02:51:05 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 02:51:05 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 02:52:00 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 02:52:14 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 02:52:14 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 02:52:15 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 02:52:15 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 02:52:15 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 02:52:15 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 02:52:18 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 02:52:18 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 02:52:18 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 02:53:09 [[32minfo[39m]: Socket connected: user (student) [9acb8ln3bZFEGDNyAAAB]
+2026-04-24 02:53:19 [[32minfo[39m]: Socket disconnected: user — transport close
+2026-04-24 02:53:19 [[32minfo[39m]: Socket connected: user (student) [pzk2hiHsGA5Fj8XLAAAE]
+2026-04-24 02:53:53 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 02:55:34 [[32minfo[39m]: Socket connected: user (student) [EaXCGW8XJg85Zz2rAAAG]
+2026-04-24 02:56:19 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 02:58:20 [[32minfo[39m]: Socket connected: user2 (student) [6QAHK1vVlg8r2DAYAAAI]
+2026-04-24 03:13:43 [[32minfo[39m]: Socket disconnected: user2 — client namespace disconnect
+2026-04-24 03:13:52 [[32minfo[39m]: Socket connected: user2 (student) [eP4XcMWsQN7NGPczAAAL]
+2026-04-24 03:14:58 [[32minfo[39m]: Socket disconnected: user2 — transport close
+2026-04-24 03:14:58 [[32minfo[39m]: Socket connected: user2 (student) [rpgsbXf2MWu8LTKoAAAO]
+2026-04-24 03:14:59 [[32minfo[39m]: Socket disconnected: user2 — transport close
+2026-04-24 03:14:59 [[32minfo[39m]: Socket connected: user2 (student) [icaDue1SD_oi_rZhAAAR]
+2026-04-24 03:17:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 03:17:32 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 03:17:33 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 03:17:33 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 03:17:33 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 03:17:33 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 03:17:34 [[32minfo[39m]: Socket connected: user2 (student) [M7EAZzJ9JCINgab0AAAB]
+2026-04-24 03:17:36 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 03:17:36 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 03:17:36 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 03:17:54 [[32minfo[39m]: Socket disconnected: user2 — client namespace disconnect
+2026-04-24 03:17:54 [[32minfo[39m]: Socket connected: user2 (student) [EaZUsQbZdCRPYD4xAAAE]
+2026-04-24 03:18:04 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 03:18:17 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 03:18:17 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 03:18:18 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 03:18:18 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 03:18:18 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 03:18:18 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 03:18:19 [[32minfo[39m]: Socket connected: user2 (student) [bvo5eVmMa4ct9rYTAAAB]
+2026-04-24 03:18:21 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 03:18:21 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 03:18:21 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 03:18:44 [[32minfo[39m]: Socket connected: user (student) [ntHzWTwcrmd4prkHAAAE]
+2026-04-24 03:19:10 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 03:19:18 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ikHYV3F7ByjBoELiAAAG]
+2026-04-24 03:19:23 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 03:19:23 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [GQzS7EA3LwCpxqKaAAAJ]
+2026-04-24 03:19:32 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 03:19:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [wYtUvrWrRASNQ4s0AAAM]
+2026-04-24 03:23:19 [[32minfo[39m]: Socket disconnected: user2 — client namespace disconnect
+2026-04-24 03:31:16 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 03:31:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 03:31:20 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 03:31:21 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 03:31:21 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 03:31:21 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 03:31:21 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 03:58:49 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 03:58:49 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 03:58:50 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 03:58:50 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 03:58:50 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 03:58:50 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 03:58:53 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 03:58:53 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 03:58:53 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 04:00:06 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [LUbXxwGcxOIWWbQrAAAC]
+2026-04-24 04:04:19 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:10:37 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [CU9Tg-nOJZ4AecEJAAAF]
+2026-04-24 04:12:52 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 04:13:22 [[32minfo[39m]: Socket connected: user (student) [JAuqRRRn-SE8GMzxAAAH]
+2026-04-24 04:14:47 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 04:16:05 [[32minfo[39m]: Socket connected: driver101 (driver) [AS1lDyHz0yQ53m2iAAAJ]
+2026-04-24 04:16:14 [[32minfo[39m]: Socket disconnected: driver101 — client namespace disconnect
+2026-04-24 04:16:25 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [5Qze53XU70PzGSYZAAAL]
+2026-04-24 04:17:59 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:17:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [2Yxj5-sq8aQnOM32AAAO]
+2026-04-24 04:27:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:27:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:27:20 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 04:27:20 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 04:27:20 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 04:27:20 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 04:27:23 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 04:27:23 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 04:27:23 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 04:27:31 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [D6EYTSIDVwpzOt1vAAAB]
+2026-04-24 04:28:08 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:28:08 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:28:09 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 04:28:09 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 04:28:09 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 04:28:09 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 04:28:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OQlM8ah2i_jOHu1WAAAB]
+2026-04-24 04:28:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:28:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:29:19 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:29:19 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:29:20 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 04:29:20 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 04:29:20 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 04:29:20 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 04:29:23 [[32minfo[39m]: 🚌 Building road paths for 0 buses...
+2026-04-24 04:29:23 [[32minfo[39m]: ✅ Bus simulator initialised for 0 buses
+2026-04-24 04:29:23 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 04:29:57 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [flNJ0s-pDtk-XESFAAAC]
+2026-04-24 04:31:36 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 04:32:25 [[32minfo[39m]: Socket connected: driver102 (driver) [P5YOTo91TdMjLYTmAAAE]
+2026-04-24 04:32:31 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 04:32:38 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [XX1qD3IoHYB50SYeAAAG]
+2026-04-24 04:33:32 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:33:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [YZvzFY2tpRaNm9DkAAAJ]
+2026-04-24 04:34:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 04:34:45 [[32minfo[39m]: Socket connected: driver103 (driver) [KnOWspEXOqYFV117AAAL]
+2026-04-24 04:34:51 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-24 04:35:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [oNPwISBDsnOT4J9yAAAN]
+2026-04-24 04:35:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:35:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [gaLH62lrO7zpJ33zAAAQ]
+2026-04-24 04:36:26 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:36:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [uEK3eVn9lfUIcIaEAAAT]
+2026-04-24 04:36:31 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:36:31 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [G_ezEQ1lU0bRSr_lAAAW]
+2026-04-24 04:36:54 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:36:54 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [6-V6C2YrnmvSfqcKAAAZ]
+2026-04-24 04:36:54 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 04:37:58 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 04:38:04 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:38:04 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:38:05 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 04:38:05 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 04:38:05 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 04:38:05 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 04:38:08 [[32minfo[39m]: 🚌 Building road paths for 1 buses...
+2026-04-24 04:38:08 [[32minfo[39m]: ✅ Bus simulator initialised for 1 buses
+2026-04-24 04:38:08 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 04:38:15 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ywSkQ9zmbseSNlN-AAAB]
+2026-04-24 04:38:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:38:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ALIdcr9c5kHcXZGlAAAE]
+2026-04-24 04:39:00 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:39:00 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [tDZzlxowdYwnxmIQAAAH]
+2026-04-24 04:39:47 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:39:47 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [aAMaF4rZzap_iLhuAAAK]
+2026-04-24 04:40:52 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:40:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [WmPWRTo_MuJXezVlAAAN]
+2026-04-24 04:49:47 [[32minfo[39m]: Stop auto-created: "Muktai Nagar" (21.017899, 75.54667)
+2026-04-24 04:49:47 [[32minfo[39m]: Stop auto-created: "Prem Nagar Stop" (21.015176, 75.544465)
+2026-04-24 04:49:47 [[32minfo[39m]: Stop auto-created: "Sudatta Colony Stop" (21.028179, 75.522578)
+2026-04-24 04:49:47 [[32minfo[39m]: Stop auto-created: "Shriram Nagar Stop" (21.022703, 75.532309)
+2026-04-24 04:51:30 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:51:30 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [-zTALeDNIiqMb7ybAAAQ]
+2026-04-24 04:51:30 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 04:51:53 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 04:51:59 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 04:51:59 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 04:52:00 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 04:52:00 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 04:52:00 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 04:52:00 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 04:52:03 [[32minfo[39m]: 🚌 Building road paths for 1 buses...
+2026-04-24 04:52:03 [[32minfo[39m]: ✅ Bus simulator initialised for 1 buses
+2026-04-24 04:52:03 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 04:52:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [8jg5vllBnV0ALYeQAAAB]
+2026-04-24 04:54:13 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 04:54:13 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [wj1G4xnYDxRRqTf3AAAE]
+2026-04-24 05:02:23 [[32minfo[39m]: Stop auto-created: "Wagh Nagar Stop" (20.993157, 75.542132)
+2026-04-24 05:02:23 [[32minfo[39m]: Stop auto-created: "RMS Colony Stop" (20.998706, 75.538162)
+2026-04-24 05:02:23 [[32minfo[39m]: Stop auto-created: "Mahabal Stop" (20.98956, 75.551498)
+2026-04-24 05:02:23 [[32minfo[39m]: Stop auto-created: "Pimprala Stop" (21.015386, 75.53129)
+2026-04-24 05:02:53 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:02:53 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [6xHHBOx5FLdQJqceAAAH]
+2026-04-24 05:03:11 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:03:11 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [csZrwipnkvC3JJdGAAAK]
+2026-04-24 05:07:31 [[32minfo[39m]: Bus 121562 driver assigned: unassigned
+2026-04-24 05:07:34 [[32minfo[39m]: Bus 121562 driver assigned: 1060
+2026-04-24 05:08:04 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:08:04 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [sOI2Q-jVfRmVXG1RAAAN]
+2026-04-24 05:08:43 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:08:43 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [GxggKJo06VEDaSrTAAAQ]
+2026-04-24 05:10:35 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 05:10:41 [[32minfo[39m]: Socket connected: driver103 (driver) [m7GO12FoHUH30nYlAAAS]
+2026-04-24 05:10:48 [[32minfo[39m]: Socket disconnected: driver103 — transport close
+2026-04-24 05:10:49 [[32minfo[39m]: Socket connected: driver103 (driver) [_liCc6mzi5AX_WDEAAAV]
+2026-04-24 05:12:34 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-24 05:12:42 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [PfSvcp5cqn_FmcNQAAAX]
+2026-04-24 05:13:52 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:13:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [DWri87qYKx2rMMWQAAAa]
+2026-04-24 05:13:54 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 05:45:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 05:45:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 05:45:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 05:45:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 05:45:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 05:45:58 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 05:46:01 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 05:46:01 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 05:46:01 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 05:46:28 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 05:46:28 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 05:46:29 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 05:46:29 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 05:46:29 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 05:46:29 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 05:47:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 05:47:20 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 05:47:35 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 05:47:35 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 05:47:36 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 05:47:36 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 05:47:36 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 05:47:36 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 05:47:40 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 05:47:40 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 05:47:40 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 05:52:40 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OLvxJwh61-s8AfkrAAAB]
+2026-04-24 05:52:52 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:52:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [agd72xgOh3bSLtkJAAAE]
+2026-04-24 05:54:48 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 05:54:48 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [jYKJdMjWAXknDGwXAAAH]
+2026-04-24 05:55:22 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 05:55:33 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [8PnMG1MDv6ibxqi-AAAJ]
+2026-04-24 05:55:36 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 06:03:02 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [D1alu5dOnId-FYA4AAAM]
+2026-04-24 06:03:44 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 06:03:53 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:03:53 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:03:55 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:03:55 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:03:55 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:03:55 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:03:58 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:03:58 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:03:58 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:04:00 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [JhXC0j_2BN71lMspAAAB]
+2026-04-24 06:04:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [3p7a2-WaFQNtWDAtAAAE]
+2026-04-24 06:04:27 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 06:04:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 06:04:38 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [KUcOD9RyHR4YUaOnAAAH]
+2026-04-24 06:10:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 06:10:48 [[32minfo[39m]: Socket connected: driver103 (driver) [4pHLgbvtnw37q2HgAAAJ]
+2026-04-24 06:11:53 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-24 06:12:08 [[32minfo[39m]: Socket connected: user (student) [FlFqPmD59BLmRkOsAAAL]
+2026-04-24 06:12:33 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 06:17:04 [[32minfo[39m]: Socket connected: user (student) [iKy62qfv-9nUA_-3AAAN]
+2026-04-24 06:17:33 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 06:17:41 [[32minfo[39m]: Socket connected: user (student) [RgaoHVW6A8D0f5ExAAAP]
+2026-04-24 06:21:22 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 06:21:27 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:21:27 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:21:28 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:21:28 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:21:28 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:21:28 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:21:29 [[32minfo[39m]: Socket connected: user (student) [XIG4S8d5FJWq4RqjAAAB]
+2026-04-24 06:21:31 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:21:31 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:21:31 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:21:47 [[32minfo[39m]: Socket connected: user (student) [ukxFHOw4-N5h8fRRAAAE]
+2026-04-24 06:21:48 [[32minfo[39m]: Socket disconnected: user — transport close
+2026-04-24 06:53:51 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:53:51 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:53:56 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:53:56 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:54:00 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:54:00 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:54:01 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:54:01 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:54:01 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:54:01 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:54:02 [[32minfo[39m]: Socket connected: user (student) [VSm2T2qWd1U9jJynAAAB]
+2026-04-24 06:54:04 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:54:04 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:54:04 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:54:07 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 06:54:14 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:54:14 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:54:15 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:54:15 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:54:15 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:54:15 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:54:15 [[32minfo[39m]: Socket connected: user (student) [HIWvD5ZtZ7_4zXtVAAAB]
+2026-04-24 06:54:18 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:54:18 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:54:18 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:54:39 [[32minfo[39m]: Socket disconnected: user — transport close
+2026-04-24 06:54:52 [[32minfo[39m]: Socket connected: user (student) [PPrsualKLafoU2frAAAE]
+2026-04-24 06:55:27 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 06:55:41 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Z2IIA7sax-2NHKrMAAAG]
+2026-04-24 06:56:11 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 06:56:19 [[32minfo[39m]: Socket connected: driver101 (driver) [L2U1ZoNhRe8-Az--AAAI]
+2026-04-24 06:58:51 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:58:51 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:59:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:59:01 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:59:04 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:59:04 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:59:05 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:59:05 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:59:05 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:59:05 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:59:05 [[32minfo[39m]: Socket connected: driver101 (driver) [_sww2MQW4FSfVy9fAAAB]
+2026-04-24 06:59:08 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:59:08 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:59:08 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:59:11 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 06:59:18 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 06:59:18 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 06:59:19 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 06:59:19 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 06:59:19 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 06:59:19 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 06:59:19 [[32minfo[39m]: Socket connected: driver101 (driver) [rvhLku8JPaP453MmAAAB]
+2026-04-24 06:59:22 [[32minfo[39m]: 🚌 Building road paths for 2 buses...
+2026-04-24 06:59:22 [[32minfo[39m]: ✅ Bus simulator initialised for 2 buses
+2026-04-24 06:59:22 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 06:59:40 [[32minfo[39m]: Socket connected: driver101 (driver) [qjXZko-ZBJqwQf85AAAE]
+2026-04-24 07:00:00 [[32minfo[39m]: Socket disconnected: driver101 — client namespace disconnect
+2026-04-24 07:00:08 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [8mCK87Xw-5_FnGk7AAAG]
+2026-04-24 07:01:31 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:01:31 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [K0E01rp6kY33dA-zAAAJ]
+2026-04-24 07:02:18 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 07:02:29 [[32minfo[39m]: Socket connected: driver102 (driver) [t7h-BYzD4D6QgZuaAAAL]
+2026-04-24 07:04:22 [[33mwarn[39m]: EMERGENCY: Bus BUS-12 by driver102 at 21.023566,75.776886
+2026-04-24 07:04:27 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 07:04:38 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [KbEHu3rNZhLZhE4zAAAN]
+2026-04-24 07:05:05 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:05:06 [[32minfo[39m]: Socket disconnected: driver101 — transport close
+2026-04-24 07:05:13 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 07:05:13 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 07:05:14 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 07:05:14 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 07:05:14 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 07:05:14 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 07:06:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 07:06:43 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 07:06:44 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 07:06:44 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 07:06:44 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 07:06:44 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 07:06:47 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 07:06:47 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 07:06:47 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 07:06:48 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 07:07:07 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 07:07:07 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 07:07:36 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 07:07:36 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 07:07:37 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 07:07:37 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 07:07:37 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 07:07:37 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 07:07:40 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 07:07:40 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 07:07:40 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 07:08:46 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [dlQGm2iM8HuCaCNbAAAC]
+2026-04-24 07:11:11 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:11:11 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [5GpNSQIHuPKmcojcAAAF]
+2026-04-24 07:12:04 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:12:04 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ZmVBRH2WwoF1_btKAAAI]
+2026-04-24 07:12:43 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:12:43 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [60NMDA2_iqzIpm0gAAAL]
+2026-04-24 07:14:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:14:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OQYvAwwAIsfdePBzAAAO]
+2026-04-24 07:14:12 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 07:14:51 [[32minfo[39m]: Socket connected: driver101 (driver) [hJO3axrGF3yxQJFRAAAQ]
+2026-04-24 07:15:06 [[32minfo[39m]: Socket disconnected: driver101 — client namespace disconnect
+2026-04-24 07:15:15 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Fq2qEHc1ZUKt1F2cAAAS]
+2026-04-24 07:17:23 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 07:17:38 [[32minfo[39m]: Socket connected: driver102 (driver) [XTIjbqNhsvAIjeS5AAAU]
+2026-04-24 07:18:00 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 07:18:08 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [xW-4Ofi8na6WRgNsAAAW]
+2026-04-24 07:18:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:18:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [yfoFAHua31smIZXiAAAZ]
+2026-04-24 07:18:28 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 07:19:44 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 07:37:07 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 07:37:07 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 07:37:08 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 07:37:08 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 07:37:08 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 07:37:08 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 07:37:11 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 07:37:11 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 07:37:11 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 07:38:06 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [EbFjwQGA9w6e79x_AAAB]
+2026-04-24 07:40:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:40:10 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [4OQ-BRNCkOQQumzCAAAE]
+2026-04-24 07:40:57 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 07:40:57 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [felFoVnr-v2IUWnpAAAH]
+2026-04-24 08:05:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 08:05:38 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Pi5r98ysBZ0zvT0HAAAK]
+2026-04-24 08:23:25 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 08:23:44 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 08:23:44 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 08:36:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 08:36:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 08:36:40 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 08:36:40 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 08:36:40 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 08:36:40 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 08:36:43 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 08:36:43 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 08:36:43 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 08:37:05 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [qov2lM7TI-cLCVpMAAAC]
+2026-04-24 08:38:43 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 08:38:48 [[32minfo[39m]: Socket connected: driver102 (driver) [cW6R8gYRqHSsC8g1AAAE]
+2026-04-24 08:39:12 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 08:39:20 [[32minfo[39m]: Socket connected: user (student) [TJwUo4fQAQxxWBPNAAAG]
+2026-04-24 08:40:45 [[32minfo[39m]: Socket disconnected: user — client namespace disconnect
+2026-04-24 08:43:03 [[32minfo[39m]: Socket connected: user322005 (student) [5f1y-FcUBEpVXAL5AAAI]
+2026-04-24 08:44:28 [[32minfo[39m]: Socket disconnected: user322005 — client namespace disconnect
+2026-04-24 08:46:23 [[32minfo[39m]: Socket connected: user123 (student) [5HaK1zi8YxCqYdj_AAAK]
+2026-04-24 08:47:27 [[32minfo[39m]: Socket disconnected: user123 — client namespace disconnect
+2026-04-24 08:48:39 [[32minfo[39m]: Socket connected: user000 (student) [P1R1ilGKKdnE6foEAAAM]
+2026-04-24 08:49:36 [[32minfo[39m]: Socket disconnected: user000 — transport close
+2026-04-24 08:49:37 [[32minfo[39m]: Socket connected: user000 (student) [l2xRjuFLfVAeZfm5AAAP]
+2026-04-24 08:50:27 [[32minfo[39m]: Socket disconnected: user000 — client namespace disconnect
+2026-04-24 08:50:36 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [RJfogZ60YcujQne5AAAR]
+2026-04-24 08:50:46 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 08:50:46 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [xUI0DcOeD3GkwExIAAAU]
+2026-04-24 08:52:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 08:52:18 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [YvfIoIxBflshAOSlAAAX]
+2026-04-24 08:52:31 [[32minfo[39m]: Bus BUS-10 driver assigned: 1062
+2026-04-24 08:53:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 08:53:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 08:53:43 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 08:53:44 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 08:53:44 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 08:53:44 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 08:53:44 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:01:35 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:01:35 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:18:14 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:18:14 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:18:15 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:18:15 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:18:15 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:18:15 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:18:19 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:18:19 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:18:19 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:18:40 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:18:40 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:19:08 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:19:08 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:23:20 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:23:20 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:26:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:26:32 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:26:33 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:26:33 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:26:33 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:26:33 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:26:36 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:26:36 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:26:36 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:26:43 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 13:26:50 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:26:50 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:26:51 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:26:51 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:26:51 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:26:51 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:26:54 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:26:54 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:26:54 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:31:25 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:31:25 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:31:26 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:31:26 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:31:26 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:31:26 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:31:29 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:31:29 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:31:29 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:37:49 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:37:49 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:42:36 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:42:36 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:42:37 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:42:37 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:42:37 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:42:37 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:42:41 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:42:41 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:42:41 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:44:36 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [1OS75Q7z61V8f57MAAAC]
+2026-04-24 13:51:02 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:51:02 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:51:04 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:51:04 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:51:04 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:51:04 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:51:07 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:51:07 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:51:07 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:51:14 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [PWLIgEprkm2kEz5IAAAB]
+2026-04-24 13:51:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:51:52 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:51:53 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:51:53 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:51:53 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:51:53 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:51:53 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [t4EbgXQ44AXOUPRhAAAB]
+2026-04-24 13:52:34 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 13:52:34 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 13:52:35 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 13:52:35 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 13:52:35 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 13:52:35 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 13:52:38 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 13:52:38 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 13:52:38 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 13:53:04 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OgXbKTVzINXVp1xXAAAB]
+2026-04-24 13:53:15 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 13:55:12 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [JduWD1sv0Ay3VSlsAAAE]
+2026-04-24 13:55:44 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 13:55:44 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [iockbvWVPrQHKGV4AAAH]
+2026-04-24 14:10:47 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:10:47 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:10:49 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:10:49 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:10:49 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:10:49 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:10:52 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 14:10:52 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 14:10:52 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 14:10:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [aQa0XqRShqKkNVtlAAAB]
+2026-04-24 14:11:34 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 14:11:39 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:11:39 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:11:40 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:11:40 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:11:40 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:11:40 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:11:40 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [v84QSJEVGAom9dfxAAAB]
+2026-04-24 14:11:43 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 14:11:43 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 14:11:43 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 14:11:48 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 14:12:02 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [xaq-Z3-o48hGmJGaAAAE]
+2026-04-24 14:12:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-24 14:12:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [FH6eX-A5TmolYY64AAAH]
+2026-04-24 14:22:49 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:22:49 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:22:50 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:22:50 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:22:50 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:22:50 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:22:50 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [INvCREy2FJE8_9pjAAAB]
+2026-04-24 14:36:21 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:36:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:36:23 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:36:23 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:36:23 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:36:23 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:36:26 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 14:36:26 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 14:36:26 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 14:36:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Rk8ZY7_X2EPIvtXMAAAC]
+2026-04-24 14:38:06 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 14:38:11 [[32minfo[39m]: Socket connected: user000 (student) [-BLRUHb7WFpW9r5LAAAE]
+2026-04-24 14:38:21 [[32minfo[39m]: Socket disconnected: user000 — transport close
+2026-04-24 14:38:22 [[32minfo[39m]: Socket connected: user000 (student) [EuMD8NUNYvqw7vovAAAH]
+2026-04-24 14:38:46 [[32minfo[39m]: Socket disconnected: user000 — client namespace disconnect
+2026-04-24 14:38:54 [[32minfo[39m]: Socket connected: driver102 (driver) [TZUGkg34HINYqwzPAAAJ]
+2026-04-24 14:39:17 [[33mwarn[39m]: EMERGENCY: Bus BUS-12 by driver102 at 21.023566,75.776886
+2026-04-24 14:39:55 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 14:40:03 [[32minfo[39m]: Socket connected: user000 (student) [Rho5uTBKxKGvu-zCAAAL]
+2026-04-24 14:40:22 [[32minfo[39m]: Socket disconnected: user000 — client namespace disconnect
+2026-04-24 14:40:29 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [qPmXBHQAPsimUTjRAAAN]
+2026-04-24 14:44:35 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 14:44:44 [[32minfo[39m]: Socket connected: driver101 (driver) [ykX1DYL1Shg9UTZDAAAP]
+2026-04-24 14:45:22 [[32minfo[39m]: Socket disconnected: driver101 — client namespace disconnect
+2026-04-24 14:45:30 [[32minfo[39m]: Socket connected: user123 (student) [9Wm9Wft2WTCvl-qrAAAR]
+2026-04-24 14:56:28 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:56:28 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:56:29 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:56:29 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:56:29 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:56:29 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:56:29 [[32minfo[39m]: Socket connected: user123 (student) [00aJBfmBeRmx73hxAAAB]
+2026-04-24 14:56:32 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 14:56:32 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 14:56:32 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 14:56:55 [[32minfo[39m]: SIGINT — shutting down...
+2026-04-24 14:57:00 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 14:57:00 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 14:57:01 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 14:57:01 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 14:57:01 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 14:57:01 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 14:57:02 [[32minfo[39m]: Socket connected: user123 (student) [RWliynD8rRUJ-9fpAAAB]
+2026-04-24 14:57:04 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 14:57:04 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 14:57:04 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 14:57:13 [[32minfo[39m]: Socket disconnected: user123 — transport close
+2026-04-24 15:00:05 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:00:05 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:00:06 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:00:06 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:00:06 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:00:06 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 15:00:09 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 15:00:09 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 15:00:09 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 15:00:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:00:32 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:00:33 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:00:33 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:00:33 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:00:33 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 15:00:36 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 15:00:36 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 15:00:36 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 15:00:56 [[32minfo[39m]: Socket connected: user123 (student) [HMc4JEGg8-6IR9UMAAAC]
+2026-04-24 15:01:06 [[32minfo[39m]: Socket disconnected: user123 — client namespace disconnect
+2026-04-24 15:06:22 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:06:22 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:06:23 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:06:23 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:06:23 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:06:23 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 15:06:26 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 15:06:26 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 15:06:26 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 15:06:47 [[32minfo[39m]: Socket connected: driver102 (driver) [7Zl4t0VdXVhCxvyPAAAC]
+2026-04-24 15:06:52 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:06:52 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:06:53 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:06:53 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:06:53 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:06:53 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 15:06:53 [[32minfo[39m]: Socket connected: driver102 (driver) [uo8cvfzGGS8X1hZIAAAB]
+2026-04-24 15:07:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:07:23 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:07:24 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:07:24 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:07:24 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:07:24 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-24 15:07:26 [[32minfo[39m]: Socket connected: driver102 (driver) [2ad9N1FYuHBiNG7aAAAB]
+2026-04-24 15:07:27 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-24 15:07:27 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-24 15:07:27 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-24 15:08:34 [[32minfo[39m]: Socket disconnected: driver102 — transport close
+2026-04-24 15:08:47 [[32minfo[39m]: Socket connected: driver102 (driver) [Ynsb0PbY4drCHkPYAAAE]
+2026-04-24 15:09:03 [[32minfo[39m]: Driver driver102 notified students/admins: delay
+2026-04-24 15:09:16 [[33mwarn[39m]: EMERGENCY: Bus BUS-12 by driver102 at 21.023566,75.776886
+2026-04-24 15:09:16 [[32minfo[39m]: Driver driver102 notified students/admins: breakdown
+2026-04-24 15:09:26 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 15:09:42 [[32minfo[39m]: Socket connected: user123 (student) [Hgzk6DjVQlvQKjtVAAAG]
+2026-04-24 15:09:49 [[32minfo[39m]: Socket disconnected: user123 — transport close
+2026-04-24 15:09:50 [[32minfo[39m]: Socket connected: user123 (student) [q9FX2Ce4UOofKqzaAAAJ]
+2026-04-24 15:09:58 [[32minfo[39m]: Socket disconnected: user123 — client namespace disconnect
+2026-04-24 15:10:21 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [67uWLE-m-1JFqCSCAAAL]
+2026-04-24 15:10:58 [[32minfo[39m]: Admin Admin SSBT's COET broadcast notification [everyone]: 🚨 Emergency Alert
+2026-04-24 15:11:09 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-24 15:11:17 [[32minfo[39m]: Socket connected: driver102 (driver) [Db6iIIJD9X4SC07-AAAN]
+2026-04-24 15:11:33 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-24 15:11:40 [[32minfo[39m]: Socket connected: user000 (student) [9qANPA2VWMAfQq1fAAAP]
+2026-04-24 15:11:48 [[32minfo[39m]: Socket disconnected: user000 — client namespace disconnect
+2026-04-24 15:11:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-24 15:11:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-24 15:11:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-24 15:11:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-24 15:11:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-24 15:11:58 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:03:05 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:03:05 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:03:08 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:03:08 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:03:08 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:03:08 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:03:11 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:03:11 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:03:11 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:04:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [GPTdfs4sIaXzMRqIAAAB]
+2026-04-25 00:05:46 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-25 00:05:46 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [aamRe3KCV-lPEpavAAAE]
+2026-04-25 00:06:26 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:06:35 [[32minfo[39m]: Socket connected: driver103 (driver) [KlEIVlBBy0bpqP9IAAAG]
+2026-04-25 00:06:52 [[32minfo[39m]: Driver driver103 notified students/admins: breakdown
+2026-04-25 00:06:55 [[32minfo[39m]: Driver driver103 notified students/admins: arrived
+2026-04-25 00:06:57 [[32minfo[39m]: Driver driver103 notified students/admins: delay
+2026-04-25 00:07:02 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:07:09 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [9CV2La1wNXKo_uA4AAAI]
+2026-04-25 00:07:27 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:07:32 [[32minfo[39m]: Socket connected: driver103 (driver) [acD6izFqC9FMNV-EAAAK]
+2026-04-25 00:07:37 [[32minfo[39m]: Driver driver103 notified students/admins: arrived
+2026-04-25 00:07:39 [[32minfo[39m]: Driver driver103 notified students/admins: breakdown
+2026-04-25 00:07:40 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:07:51 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [rGz080uqIaB1IqoiAAAM]
+2026-04-25 00:13:48 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:13:54 [[32minfo[39m]: Socket connected: driver103 (driver) [zRLhZB8niiDf44vuAAAO]
+2026-04-25 00:14:09 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:14:43 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:14:43 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:14:44 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:14:44 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:14:44 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:14:44 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:14:47 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:14:47 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:14:47 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:14:51 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [0tE_Wv59qwHafn0pAAAB]
+2026-04-25 00:15:21 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:15:25 [[32minfo[39m]: Socket connected: driver103 (driver) [cBD9ilB9ULszdD9TAAAD]
+2026-04-25 00:22:04 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:22:04 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:22:08 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:22:10 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:22:10 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:22:10 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:22:10 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:22:10 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:22:13 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:22:13 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:22:13 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:22:15 [[32minfo[39m]: Socket connected: driver103 (driver) [QndL1ykhDhnlJqYCAAAB]
+2026-04-25 00:22:46 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:22:46 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:22:47 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:22:47 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:22:47 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:22:47 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:22:48 [[32minfo[39m]: Socket connected: driver103 (driver) [wD1BncQKLyMz87CjAAAB]
+2026-04-25 00:22:50 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:22:51 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:22:51 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:22:55 [[32minfo[39m]: Socket disconnected: driver103 — transport close
+2026-04-25 00:23:06 [[32minfo[39m]: Socket connected: driver103 (driver) [SkN58eVTZzKQzY9UAAAE]
+2026-04-25 00:23:16 [[32minfo[39m]: Socket disconnected: driver103 — transport close
+2026-04-25 00:23:16 [[32minfo[39m]: Socket connected: driver103 (driver) [wLb-i5TqBbcQKKwEAAAH]
+2026-04-25 00:23:18 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:23:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [eIzvd3x596I2KRnaAAAJ]
+2026-04-25 00:24:08 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:24:14 [[32minfo[39m]: Socket connected: driver103 (driver) [0oh23XieLTVMxF4FAAAL]
+2026-04-25 00:24:28 [[32minfo[39m]: Driver driver103 notified students/admins: breakdown
+2026-04-25 00:24:30 [[32minfo[39m]: Driver driver103 notified students/admins: arrived
+2026-04-25 00:24:33 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:24:41 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [gVkZHN9Hf1CEaAG5AAAN]
+2026-04-25 00:26:25 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:26:31 [[32minfo[39m]: Socket connected: driver103 (driver) [5pF2RvVTitroSO9jAAAP]
+2026-04-25 00:26:43 [[32minfo[39m]: Driver driver103 notified students/admins: custom
+2026-04-25 00:26:50 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:26:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [TKsiAlelwsGbW3YZAAAR]
+2026-04-25 00:32:21 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:32:21 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:32:22 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:32:22 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:32:22 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:32:22 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:32:25 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:32:25 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:32:25 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:32:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [IzkYHXO0TqBtXO8dAAAB]
+2026-04-25 00:32:57 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:32:57 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:32:58 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:32:58 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:32:58 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:32:58 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:32:58 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [ezAWr18SZNJNpj5JAAAB]
+2026-04-25 00:33:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 00:33:23 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 00:33:24 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 00:33:24 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 00:33:24 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 00:33:24 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 00:33:24 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Cfsqp7qI-6A1CuwWAAAB]
+2026-04-25 00:33:27 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 00:33:27 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 00:33:27 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 00:33:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-04-25 00:33:46 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [LZ-IjDXCPHHKC91TAAAE]
+2026-04-25 00:34:21 [[32minfo[39m]: Admin Admin SSBT's COET broadcast notification [drivers]: Route Change Today
+2026-04-25 00:34:24 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 00:34:27 [[32minfo[39m]: Socket connected: driver103 (driver) [Bsp1D12ThCMgYHN6AAAG]
+2026-04-25 00:34:48 [[33mwarn[39m]: EMERGENCY: Bus BUS-10 by driver103 at 21.023566,75.776886
+2026-04-25 00:34:48 [[32minfo[39m]: Driver driver103 notified students/admins: breakdown
+2026-04-25 00:34:52 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-04-25 00:35:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zVugQEBw_CJr4DFOAAAI]
+2026-04-25 17:53:29 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 17:53:30 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 17:53:31 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 17:53:31 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 17:53:31 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 17:53:31 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-04-25 17:53:34 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-04-25 17:53:34 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-04-25 17:53:34 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-04-25 17:54:11 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [Q1VbEm8LgsWfAoIBAAAC]
+2026-04-25 17:54:29 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-04-25 17:54:33 [[32minfo[39m]: Socket connected: driver102 (driver) [PsCJhOMehUv-bIyLAAAE]
+2026-04-25 17:54:35 [[32minfo[39m]: Socket disconnected: driver102 — client namespace disconnect
+2026-04-25 17:54:44 [[32minfo[39m]: Socket connected: user322005 (student) [KJa9mKqsEsmo1oTyAAAG]
+2026-04-25 17:54:57 [[32minfo[39m]: Socket disconnected: user322005 — transport close
+2026-04-25 17:55:00 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-04-25 17:55:00 [[32minfo[39m]: ✅ Tables synced
+2026-04-25 17:55:01 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-04-25 17:55:01 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-04-25 17:55:01 [[32minfo[39m]: 📡 Environment: development
+2026-04-25 17:55:01 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-13 21:08:23 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-13 21:08:24 [[32minfo[39m]: ✅ Tables synced
+2026-05-13 21:08:25 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-13 21:08:25 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-13 21:08:25 [[32minfo[39m]: 📡 Environment: development
+2026-05-13 21:08:25 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-13 21:08:28 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-13 21:08:29 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-13 21:08:29 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-13 21:09:20 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [9_lZlNa4Y0oDLu1GAAAB]
+2026-05-13 21:09:34 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:09:35 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [951r-XK3KnOJjIiBAAAE]
+2026-05-13 21:11:23 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:11:23 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [-G74oi4LEWmJgBwbAAAH]
+2026-05-13 21:33:13 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-13 21:33:13 [[32minfo[39m]: ✅ Tables synced
+2026-05-13 21:33:14 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-13 21:33:14 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-13 21:33:14 [[32minfo[39m]: 📡 Environment: development
+2026-05-13 21:33:14 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-13 21:33:17 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-13 21:33:17 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-13 21:33:17 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-13 21:34:12 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [oPAabEXQatc58hfPAAAC]
+2026-05-13 21:34:52 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:34:53 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [mKK2gLzoSkKykSM2AAAF]
+2026-05-13 21:35:10 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:35:11 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [dQgWPsQFecuFg1xWAAAI]
+2026-05-13 21:36:37 [[32minfo[39m]: SIGINT — shutting down...
+2026-05-13 21:36:44 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-13 21:36:44 [[32minfo[39m]: ✅ Tables synced
+2026-05-13 21:36:45 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-13 21:36:45 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-13 21:36:45 [[32minfo[39m]: 📡 Environment: development
+2026-05-13 21:36:45 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-13 21:36:45 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [r7rdQ-Cx0vM0zGxUAAAB]
+2026-05-13 21:36:48 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-13 21:36:48 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-13 21:36:48 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-13 21:37:05 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:37:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [23C8AB_EZgmd_k3xAAAE]
+2026-05-13 21:40:18 [[32minfo[39m]: SIGINT — shutting down...
+2026-05-13 21:40:24 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-13 21:40:24 [[32minfo[39m]: ✅ Tables synced
+2026-05-13 21:40:26 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-13 21:40:26 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-13 21:40:26 [[32minfo[39m]: 📡 Environment: development
+2026-05-13 21:40:26 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-13 21:40:26 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [qsrwdNd3cZtaQmixAAAB]
+2026-05-13 21:40:29 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-13 21:40:29 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-13 21:40:29 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-13 21:40:29 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-13 21:40:52 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [85mVzWb6ICjDvOnLAAAE]
+2026-05-13 21:45:44 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-13 21:45:44 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:12:05 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:12:05 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:12:06 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:12:06 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:12:06 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:12:06 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:12:10 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:12:10 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:12:10 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:14:28 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [OpFbaOq7H-yfpUkhAAAB]
+2026-05-17 10:24:22 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:24:22 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:24:23 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:24:23 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:24:23 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:24:23 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:24:23 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [qejKLN0ecTsx8sLxAAAB]
+2026-05-17 10:24:26 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:24:27 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:24:27 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:24:32 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:24:32 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:24:35 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:24:35 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:24:37 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:24:37 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:24:37 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:24:37 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:24:37 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [db_0tY1TJRPw6I75AAAB]
+2026-05-17 10:24:40 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:24:40 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:24:40 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:26:00 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:26:00 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:26:02 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:26:02 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:26:02 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:26:02 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:26:04 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [zgz6SneGIohI2FKBAAAB]
+2026-05-17 10:26:05 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:26:05 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:26:05 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:26:41 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:26:41 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:26:42 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:26:42 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:26:42 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:26:42 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:26:42 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [HjFdA_YjcLE3M6fzAAAB]
+2026-05-17 10:26:45 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:26:45 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:26:45 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:27:01 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:27:02 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:27:02 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:27:02 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:27:02 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:27:02 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:27:03 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [EXHxkBGpTzKB--61AAAB]
+2026-05-17 10:27:05 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:27:05 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:27:05 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:27:24 [[32minfo[39m]: SIGINT — shutting down...
+2026-05-17 10:27:30 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 10:27:31 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 10:27:32 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 10:27:32 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 10:27:32 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 10:27:32 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 10:27:32 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [IkyIiEnUDEMikMevAAAB]
+2026-05-17 10:27:35 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 10:27:35 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 10:27:35 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 10:27:58 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-17 10:28:01 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [cI8T-AAsnAe3AiPRAAAE]
+2026-05-17 10:58:17 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — transport close
+2026-05-17 11:48:24 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 11:48:24 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 11:48:26 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 11:48:26 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 11:48:26 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 11:48:26 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 11:48:29 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 11:48:29 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 11:48:29 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 11:49:15 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [QwVkuLWMnefrMSGDAAAC]
+2026-05-17 11:53:06 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-05-17 11:53:13 [[32minfo[39m]: Socket connected: driver103 (driver) [N82EUUhuduSOBui3AAAE]
+2026-05-17 11:53:45 [[32minfo[39m]: Socket disconnected: driver103 — transport close
+2026-05-17 11:53:46 [[32minfo[39m]: Socket connected: driver103 (driver) [AMiF2XYwdm4IoGnpAAAH]
+2026-05-17 11:53:51 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-05-17 11:53:59 [[32minfo[39m]: Socket connected: Admin SSBT's COET (admin) [f7Yh4RU7FduHOy6mAAAJ]
+2026-05-17 11:54:38 [[32minfo[39m]: Socket disconnected: Admin SSBT's COET — client namespace disconnect
+2026-05-17 11:54:41 [[32minfo[39m]: Socket connected: driver103 (driver) [Z5FQBjgJrthOgO23AAAL]
+2026-05-17 11:54:41 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-05-17 11:54:57 [[32minfo[39m]: Socket connected: driver103 (driver) [0YWDdTO-9clzYlshAAAO]
+2026-05-17 11:54:57 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-05-17 11:56:23 [[32minfo[39m]: Socket connected: driver103 (driver) [ObHZzdOZY4lEnoP_AAAR]
+2026-05-17 11:56:47 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 11:56:47 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 11:56:49 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 11:56:49 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 11:56:49 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 11:56:49 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 11:56:49 [[32minfo[39m]: Socket connected: driver103 (driver) [ExMNH67PONQuWIDEAAAB]
+2026-05-17 11:56:52 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 11:56:52 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 11:56:52 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 11:56:55 [[32minfo[39m]: Socket disconnected: driver103 — transport close
+2026-05-17 11:57:02 [[32minfo[39m]: Socket connected: driver103 (driver) [fpTOkv9YU8HDr0bDAAAE]
+2026-05-17 11:57:43 [[32minfo[39m]: Socket disconnected: driver103 — client namespace disconnect
+2026-05-17 11:57:51 [[32minfo[39m]: Socket connected: user123 (student) [OKCKVhhFqo470HglAAAG]
+2026-05-17 12:01:38 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 12:01:38 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 12:01:41 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 12:01:41 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 12:01:41 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 12:01:41 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 12:01:41 [[32minfo[39m]: Socket connected: user123 (student) [zj9UbkA6_Eaaw64IAAAB]
+2026-05-17 12:01:44 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 12:01:44 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 12:01:44 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 12:01:56 [[32minfo[39m]: Socket disconnected: user123 — transport close
+2026-05-17 12:01:56 [[32minfo[39m]: Socket connected: user123 (student) [IXaT8gTrhWg2w7OtAAAE]
+2026-05-17 12:02:22 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 12:02:22 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 12:02:25 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 12:02:25 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 12:02:25 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 12:02:25 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
+2026-05-17 12:02:25 [[32minfo[39m]: Socket connected: user123 (student) [X4mLRLprcB03S9Y-AAAB]
+2026-05-17 12:02:28 [[32minfo[39m]: 🚌 Building road paths for 3 buses...
+2026-05-17 12:02:28 [[32minfo[39m]: ✅ Bus simulator initialised for 3 buses
+2026-05-17 12:02:28 [[32minfo[39m]: 🔄 Bus simulation loop running
+2026-05-17 12:02:46 [[32minfo[39m]: Socket disconnected: user123 — transport close
+2026-05-17 12:03:02 [[32minfo[39m]: Socket connected: user123 (student) [JZc7UlqRlxF8FN_gAAAE]
+2026-05-17 12:03:37 [[32minfo[39m]: Socket disconnected: user123 — client namespace disconnect
+2026-05-17 12:03:50 [[32minfo[39m]: Socket connected: user322005 (student) [I_dEVI4EsUzVBHRJAAAG]
+2026-05-17 12:04:10 [[32minfo[39m]: Socket disconnected: user322005 — client namespace disconnect
+2026-05-17 12:12:06 [[32minfo[39m]: ✅ MySQL connected to localhost:3306
+2026-05-17 12:12:06 [[32minfo[39m]: ✅ Tables synced
+2026-05-17 12:12:08 [[32minfo[39m]: ✅ Socket.IO initialized
+2026-05-17 12:12:08 [[32minfo[39m]: 🚌 Bus Tracking Server running on http://localhost:5000
+2026-05-17 12:12:08 [[32minfo[39m]: 📡 Environment: development
+2026-05-17 12:12:08 [[32minfo[39m]: 🔍 Health check: http://localhost:5000/health
